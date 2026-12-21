@@ -8,7 +8,7 @@ It is a static application, not a mechanical LEGO CAD or physics simulator. **A 
 
 ### Website
 
-This repository is set up to publish the same static lab with GitHub Pages. The intended public URL is:
+The public site is the same static lab, published from this repository with GitHub Pages:
 
 https://reben80.github.io/IGP-Lego-/
 
@@ -157,7 +157,7 @@ The standalone build inlines `style.css`, `delhi-data.js`, and `app.js` into `bu
 
 ## Deployment status
 
-This version was opened and checked in Chrome locally. Numerical regression checks reproduce the reference counts and length errors. The attempted private Site publication was blocked by a Git hosting DNS/network restriction; there is no verified live URL. The complete static source is portable and can be hosted at any static web host. For local testing, simply open the HTML file.
+This version was opened and checked in Chrome locally and on the public GitHub Pages site at https://reben80.github.io/IGP-Lego-/. The live page loaded the eight-pointed star and switched to the maple leaf with the documented default counts. Numerical regression checks in the original handoff reproduce the reference counts and length errors. The complete static source remains portable and can be hosted at any static web host. For local testing, simply open the HTML file.
 
 ## Reference / provenance
 
@@ -166,4 +166,4 @@ This version was opened and checked in Chrome locally. Numerical regression chec
 - Catalog reference for 1×5 design 78329: https://www.bricklink.com/v2/catalog/catalogitem.page?P=78329
 - Catalog colors reference: https://www.bricklink.com/v3/catalog/item/color_images.page?itemNo=78329&itemType=P
 
-The user-created patterns are documented here solely for development and handoff. Permission to publish or redistribute the project or designs beyond an authorized collaborator has not been inferred.
+The interactive lab is published on GitHub Pages for this repository at the owner’s request. The original design PDFs remain separate reference material and are not included in the site.
